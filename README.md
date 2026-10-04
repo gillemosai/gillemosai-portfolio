@@ -11,7 +11,7 @@
   <h4 style="margin: 0;">Portfólio profissional desenvolvido com React + Vite + Tailwind CSS</h4>
         
       
-  [![Deploy Status](https://img.shields.io/badge/Deploy-Live-brightgreen)](https://gillemosai-kjvfe4.manus.space)
+  [![Deploy Status](https://img.shields.io/badge/Deploy-Live-brightgreen)](https://gillemosai.com)
   [![React](https://img.shields.io/badge/React-18.3.1-blue)](https://reactjs.org/)
   [![Vite](https://img.shields.io/badge/Vite-6.3.5-purple)](https://vitejs.dev/)
   [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.15-cyan)](https://tailwindcss.com/)
@@ -166,7 +166,7 @@ gillemosai-portfolio/
 ## 🚀 Deploy
 
 O projeto está hospedado e pode ser acessado em:
-**[Clique Aqui](https://gillemosai-u6rckb.manus.space/)**
+**[Clique Aqui](https://gillemosai.com)**
 
 ### Opções de Deploy
 - **Netlify**: Arraste a pasta `dist/`
